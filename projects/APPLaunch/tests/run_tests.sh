@@ -159,6 +159,13 @@ ${CXX:-g++} -std=c++17 -Wall -Wextra -Werror \
     "$test_root/../main/ui/model/gps_model.cpp" \
     -o "$build_dir/test_gps_model"
 "$build_dir/test_gps_model"
+${CXX:-g++} -std=c++17 -Wall -Wextra -Werror \
+    "$test_root/test_survey_model.cpp" \
+    "$test_root/../main/ui/model/survey_model.cpp" \
+    "$test_root/../main/ui/model/gps_model.cpp" \
+    "$test_root/../main/ui/model/spectrum_model.cpp" \
+    -o "$build_dir/test_survey_model"
+"$build_dir/test_survey_model"
 "$build_dir/test_sdr_model"
 ${CXX:-g++} -std=c++17 -Wall -Wextra -Werror \
     "$test_root/test_files_model.cpp" \

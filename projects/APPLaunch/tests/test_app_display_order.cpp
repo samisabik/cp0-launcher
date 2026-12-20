@@ -21,11 +21,12 @@ int main()
     assert(launcher_home_first_page_order("Portal") == 9);
     assert(launcher_home_first_page_order("SDR") == 10);
     assert(launcher_home_first_page_order("Fox") == 16);
-    assert(launcher_home_first_page_order("Pins") == 18);
-    assert(launcher_home_first_page_order("GPS") == 19);
-    assert(launcher_home_first_page_order("Rec") == 20);
-    assert(launcher_home_first_page_order("Pd") == 23);
-    assert(launcher_home_first_page_order("Slime") == 24);
+    assert(launcher_home_first_page_order("Survey") == 17);
+    assert(launcher_home_first_page_order("Pins") == 19);
+    assert(launcher_home_first_page_order("GPS") == 20);
+    assert(launcher_home_first_page_order("Rec") == 21);
+    assert(launcher_home_first_page_order("Pd") == 24);
+    assert(launcher_home_first_page_order("Slime") == 25);
     assert(launcher_home_first_page_order("Vim") == -1);
 
     assert(launcher_home_category("Settings") == 0);

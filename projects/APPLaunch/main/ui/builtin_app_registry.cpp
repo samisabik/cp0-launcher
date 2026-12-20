@@ -114,6 +114,8 @@ constexpr BuiltinAppRegistration BUILTIN_APPS[] = {
      nullptr, false, true, append_page_app<UIPdPage>},
     {{"GPS", "app_GPS", true, false},
      nullptr, false, true, append_page_app<UIGpsPage>},
+    {{"Survey", "app_Survey", true, false},
+     nullptr, false, true, append_page_app<UISurveyPage>},
 #endif
 };
 

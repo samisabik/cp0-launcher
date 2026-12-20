@@ -57,7 +57,7 @@ std::string line_icon_path(const std::string &name)
     static const std::set<std::string> kKnown = {
         "adsb", "air", "audio", "cli", "files", "fox", "gps", "ip_panel", "ir", "keys",
         "pd", "pins", "portal", "power", "python", "rec", "sat", "sdr", "sensors", "settings", "slime",
-        "spectrum", "ssh", "tailnet", "tracker",
+        "spectrum", "ssh", "survey", "tailnet", "tracker",
     };
     const std::string slug = app_slug(name);
     return launcher_platform::path("line/" + (kKnown.count(slug) ? slug : std::string(kFallbackIcon)) + ".png");
